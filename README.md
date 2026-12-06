@@ -3,7 +3,7 @@
 Identity and Access Management project for my Cybersecurity internship.
 Built with Keycloak for the TechCorp Enterprises scenario.
 
-Author: Shreyash Maurya (1/24/SET/BCS/279)
+Author: Shreyash Maurya 
 
 ## 1. Realm
 ![Realm](01-realm.png)
